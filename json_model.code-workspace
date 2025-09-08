@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "json_model",
+			"path": "../json_model"
+		},
+		{
+			"name": "assets",
+			"path": "C:/Users/Pavlus/Desktop/flutter_dersleri-ders-21/assets"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "automatic"
+	}
+}
